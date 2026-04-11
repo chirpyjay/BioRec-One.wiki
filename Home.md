@@ -1,8 +1,8 @@
 # BioRec-One Wiki
 
-单通道电生理记录仪，支持ECG/EMG/EEG，面向教学演示和科研场景。
+单通道电生理记录仪，用于ECG/EMG/EEG，面向教学演示和科研场景。
 
-> 📦 [GitHub 仓库](https://github.com/tl072c/BioRec-One)
+> 📦 [GitHub 仓库](https://github.com/chirpyjay/BioRec-One)
 
 ---
 
@@ -21,4 +21,4 @@
 
 ---
 
-[硬件文件](https://github.com/tl072c/BioRec-One/tree/main/hardware) · [固件文件](https://github.com/tl072c/BioRec-One/tree/main/firmware) · [示例数据](https://github.com/tl072c/BioRec-One/tree/main/examples)
+[硬件文件](https://github.com/chirpyjay/BioRec-One/tree/main/hardware) · [固件文件](https://github.com/chirpyjay/BioRec-One/tree/main/firmware) · [示例数据](https://github.com/chirpyjay/BioRec-One/tree/main/examples)
