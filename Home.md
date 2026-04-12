@@ -1,6 +1,6 @@
 # BioRec-One Wiki
 
-单通道电生理记录仪，用于ECG/EMG/EEG，面向教学演示和科研场景。
+单通道电生理记录仪，用于ECG/EMG/EEG，面向教学演示场景。
 
 > 📦 [GitHub 仓库](https://github.com/chirpyjay/BioRec-One)
 
