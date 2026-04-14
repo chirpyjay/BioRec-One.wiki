@@ -94,7 +94,7 @@ Pan–Tompkins算法用于检测R波，相邻两个R波之间的间隔（RR间�
 SPK与NPK共同参与阈值计算，用于判断当前PEAK是否为R波；判定结果又会反过来更新SPK和NPK，使阈值随信号状态自适应调整。更详细的整理记录在： [Pan–Tompkins算法的梳理 - 哔哩哔哩](https://www.bilibili.com/read/cv42028826/?opus_fallback=1) 
 
 <p align="center">
-<img src="57.png" width="2000" />
+<img src="57.jpg" width="2000" />
 </p>
 
 尝试在FPGA上实现，用示波器录制了一段AFE输出的实际波形，作为仿真阶段的参照。
@@ -107,7 +107,7 @@ SPK与NPK共同参与阈值计算，用于判断当前PEAK是否为R波；判定
 
 
 <p align="center">
-<img src="58.png" width="600" />
+<img src="58.jpg" width="600" />
 </p>
 
 仿真可行后在实际硬件上试试。
@@ -119,7 +119,7 @@ SPK与NPK共同参与阈值计算，用于判断当前PEAK是否为R波；判定
 Pan–Tompkings算法产生于1985年，它没有涉及复杂的理论，比较偏工程主导。其中不少参数都是作者通过实验确定的：在不同参数组合下统计算法的误检和漏检次数，再从中选取效果较好的配置。
 
  <p align="center">
- <img src="60.png" width="800" />
+ <img src="60.jpg" width="800" />
  </p>
 
 例如峰值水平（SPK、NPK）的估计方式（平均、中位数或一阶IIR滤波），以及检测阈值的系数，都是试出来的，没有明确的原因。
@@ -135,7 +135,7 @@ FPGA作为SPI从机，接收MCU的控制。
 每帧通信以帧头  `0x7E` （FRAME_FLAG）起始，随后依次发送命令字节（CMD）和参数字节（PARAM），构成命令阶段。命令阶段结束后，MCU发送DUMMY字节以触发从机回传CRC8校验值。
 
  <p align="center">
- <img src="61.png" width="600" />
+ <img src="61.jpg" width="600" />
  </p>
 
 命令阶段CRC8确认完毕后进入数据阶段，不同命令的行为如下：
@@ -150,7 +150,7 @@ FPGA作为SPI从机，接收MCU的控制。
 ------
 
  <p align="center">
- <img src="62.png" width="800" />
+ <img src="62.jpg" width="800" />
  </p>
 
 FPGA内置3×8 bit寄存器供MCU读写。
